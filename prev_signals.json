@@ -1,18 +1,18 @@
 {
-  "PIPPIN/USDT": {
+  "DOGS/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "mexc",
-    "price": 0.01581,
-    "last_seen": "2026-11-29T17:18:27.670548+00:00"
+    "price": 2.419e-05,
+    "last_seen": "2026-11-29T23:30:19.161185+00:00"
   },
-  "BAN/USDT": {
-    "direction": "LONG",
+  "ORDI/USDT": {
+    "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "mexc",
-    "price": 0.05077,
-    "last_seen": "2026-11-29T17:18:27.670548+00:00"
+    "exchange": "kucoin",
+    "price": 2.533,
+    "last_seen": "2026-11-29T23:30:19.161185+00:00"
   }
 }

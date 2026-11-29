@@ -1,10 +1,18 @@
 {
-  "PEOPLE/USDT": {
+  "KOMA/USDT": {
+    "direction": "SHORT",
+    "confidence": 0.75,
+    "count": 1,
+    "exchange": "mexc",
+    "price": 0.011855,
+    "last_seen": "2026-11-29T08:07:51.705308+00:00"
+  },
+  "SPX/USDT": {
     "direction": "LONG",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "kucoin",
-    "price": 0.004953,
-    "last_seen": "2026-11-29T00:56:09.743393+00:00"
+    "exchange": "bitget",
+    "price": 0.2661,
+    "last_seen": "2026-11-29T08:07:51.705308+00:00"
   }
 }

@@ -1,18 +1,18 @@
 {
-  "KOMA/USDT": {
+  "PIPPIN/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "mexc",
-    "price": 0.011855,
-    "last_seen": "2026-11-29T08:07:51.705308+00:00"
+    "price": 0.01581,
+    "last_seen": "2026-11-29T17:18:27.670548+00:00"
   },
-  "SPX/USDT": {
+  "BAN/USDT": {
     "direction": "LONG",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "bitget",
-    "price": 0.2661,
-    "last_seen": "2026-11-29T08:07:51.705308+00:00"
+    "exchange": "mexc",
+    "price": 0.05077,
+    "last_seen": "2026-11-29T17:18:27.670548+00:00"
   }
 }

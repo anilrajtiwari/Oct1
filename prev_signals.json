@@ -1,18 +1,10 @@
 {
-  "DOGS/USDT": {
+  "POPCAT/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "mexc",
-    "price": 2.419e-05,
-    "last_seen": "2026-11-29T23:30:19.161185+00:00"
-  },
-  "ORDI/USDT": {
-    "direction": "SHORT",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "kucoin",
-    "price": 2.533,
-    "last_seen": "2026-11-29T23:30:19.161185+00:00"
+    "exchange": "okx",
+    "price": 0.02733,
+    "last_seen": "2026-11-30T05:02:53.906162+00:00"
   }
 }

@@ -1,10 +1,18 @@
 {
-  "POPCAT/USDT": {
+  "MEME/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "kucoin",
-    "price": 0.02766,
-    "last_seen": "2026-12-01T08:05:38.064173+00:00"
+    "exchange": "okx",
+    "price": 0.00029,
+    "last_seen": "2026-12-02T06:18:39.062485+00:00"
+  },
+  "BAN/USDT": {
+    "direction": "SHORT",
+    "confidence": 0.75,
+    "count": 1,
+    "exchange": "mexc",
+    "price": 0.05193,
+    "last_seen": "2026-12-02T06:18:39.062485+00:00"
   }
 }

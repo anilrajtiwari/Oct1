@@ -1,26 +1,18 @@
 {
-  "BAN/USDT": {
+  "CHILLGUY/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
-    "count": 1,
-    "exchange": "bitget",
-    "price": 0.03545,
-    "last_seen": "2026-12-06T02:53:22.664071+00:00"
+    "count": 2,
+    "exchange": "mexc",
+    "price": 0.00644,
+    "last_seen": "2026-12-06T11:09:28.275073+00:00"
   },
-  "CHILLGUY/USDT": {
+  "ORDI/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "mexc",
-    "price": 0.0061,
-    "last_seen": "2026-12-06T02:53:22.664071+00:00"
-  },
-  "PNUT/USDT": {
-    "direction": "SHORT",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "okx",
-    "price": 0.02185,
-    "last_seen": "2026-12-06T02:53:22.664071+00:00"
+    "price": 2.154,
+    "last_seen": "2026-12-06T11:09:28.275073+00:00"
   }
 }

@@ -1,18 +1,10 @@
 {
-  "DOGE/USDT": {
-    "direction": "LONG",
-    "confidence": 1.0,
-    "count": 1,
-    "exchange": "okx",
-    "price": 0.04931,
-    "last_seen": "2026-12-06T19:40:22.232755+00:00"
-  },
-  "FARTCOIN/USDT": {
+  "CHILLGUY/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "kucoin",
-    "price": 0.0523,
-    "last_seen": "2026-12-06T19:40:22.232755+00:00"
+    "price": 0.005883,
+    "last_seen": "2026-12-07T01:36:44.807163+00:00"
   }
 }

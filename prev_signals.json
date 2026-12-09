@@ -1,10 +1,18 @@
 {
-  "BRETT/USDT": {
+  "FARTCOIN/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "mexc",
-    "price": 0.002827,
-    "last_seen": "2026-12-08T22:47:39.680674+00:00"
+    "price": 0.05804,
+    "last_seen": "2026-12-09T07:20:05.316906+00:00"
+  },
+  "POPCAT/USDT": {
+    "direction": "SHORT",
+    "confidence": 0.75,
+    "count": 1,
+    "exchange": "kucoin",
+    "price": 0.02416,
+    "last_seen": "2026-12-09T07:20:05.316906+00:00"
   }
 }

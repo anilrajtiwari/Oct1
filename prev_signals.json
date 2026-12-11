@@ -1,10 +1,10 @@
 {
-  "ORDI/USDT": {
-    "direction": "LONG",
+  "ACT/USDT": {
+    "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "mexc",
-    "price": 2.182,
-    "last_seen": "2026-12-10T10:58:23.401789+00:00"
+    "exchange": "bitget",
+    "price": 0.012026,
+    "last_seen": "2026-12-11T04:02:55.196844+00:00"
   }
 }

@@ -1,10 +1,10 @@
 {
-  "WIF/USDT": {
-    "direction": "LONG",
+  "DOGS/USDT": {
+    "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "okx",
-    "price": 0.1119,
-    "last_seen": "2026-12-12T11:36:55.995566+00:00"
+    "exchange": "bitget",
+    "price": 2.079e-05,
+    "last_seen": "2026-12-13T03:31:27.953939+00:00"
   }
 }

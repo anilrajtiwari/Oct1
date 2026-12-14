@@ -1,18 +1,10 @@
 {
-  "PIPPIN/USDT": {
+  "AIXBT/USDT": {
     "direction": "SHORT",
-    "confidence": 0.75,
+    "confidence": 1.0,
     "count": 1,
-    "exchange": "okx",
-    "price": 0.00969,
-    "last_seen": "2026-12-13T18:38:44.454613+00:00"
-  },
-  "PENGU/USDT": {
-    "direction": "SHORT",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "okx",
-    "price": 0.003251,
-    "last_seen": "2026-12-13T18:38:44.454613+00:00"
+    "exchange": "kucoin",
+    "price": 0.00998,
+    "last_seen": "2026-12-14T08:23:25.278574+00:00"
   }
 }

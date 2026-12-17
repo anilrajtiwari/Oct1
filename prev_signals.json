@@ -1,18 +1,10 @@
 {
-  "MEME/USDT": {
+  "WIF/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "kucoin",
-    "price": 0.0003614,
-    "last_seen": "2026-12-16T21:31:44.872643+00:00"
-  },
-  "BAN/USDT": {
-    "direction": "SHORT",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "mexc",
-    "price": 0.04488,
-    "last_seen": "2026-12-16T21:31:44.872643+00:00"
+    "price": 0.0997,
+    "last_seen": "2026-12-17T01:59:39.407420+00:00"
   }
 }

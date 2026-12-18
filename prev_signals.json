@@ -1,18 +1,1 @@
-{
-  "DOGE/USDT": {
-    "direction": "LONG",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "kucoin",
-    "price": 0.04662,
-    "last_seen": "2026-12-18T16:34:14.899538+00:00"
-  },
-  "1000BONK/USDT": {
-    "direction": "LONG",
-    "confidence": 1.0,
-    "count": 1,
-    "exchange": "kucoin",
-    "price": 0.001925,
-    "last_seen": "2026-12-18T16:34:14.899538+00:00"
-  }
-}
+{}

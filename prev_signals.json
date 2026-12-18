@@ -1,18 +1,18 @@
 {
-  "FLOKI/USDT": {
+  "DOGE/USDT": {
     "direction": "LONG",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "mexc",
-    "price": 1.553e-05,
-    "last_seen": "2026-12-18T10:53:58.196318+00:00"
+    "exchange": "kucoin",
+    "price": 0.04662,
+    "last_seen": "2026-12-18T16:34:14.899538+00:00"
   },
-  "BOME/USDT": {
+  "1000BONK/USDT": {
     "direction": "LONG",
-    "confidence": 0.75,
+    "confidence": 1.0,
     "count": 1,
-    "exchange": "bitget",
-    "price": 0.0004305,
-    "last_seen": "2026-12-18T10:53:58.196318+00:00"
+    "exchange": "kucoin",
+    "price": 0.001925,
+    "last_seen": "2026-12-18T16:34:14.899538+00:00"
   }
 }

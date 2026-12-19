@@ -1,18 +1,1 @@
-{
-  "WIF/USDT": {
-    "direction": "LONG",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "kucoin",
-    "price": 0.1146,
-    "last_seen": "2026-12-19T19:26:58.708916+00:00"
-  },
-  "PENGU/USDT": {
-    "direction": "SHORT",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "okx",
-    "price": 0.003392,
-    "last_seen": "2026-12-19T19:26:58.708916+00:00"
-  }
-}
+{}

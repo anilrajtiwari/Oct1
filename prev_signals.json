@@ -1,18 +1,26 @@
 {
-  "ORDI/USDT": {
-    "direction": "LONG",
+  "DOGS/USDT": {
+    "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "bitget",
-    "price": 2.211,
-    "last_seen": "2026-12-21T00:59:59.181988+00:00"
+    "price": 2.142e-05,
+    "last_seen": "2026-12-21T06:52:36.765810+00:00"
   },
-  "CHILLGUY/USDT": {
-    "direction": "LONG",
+  "SPX/USDT": {
+    "direction": "SHORT",
+    "confidence": 0.75,
+    "count": 1,
+    "exchange": "bitget",
+    "price": 0.2479,
+    "last_seen": "2026-12-21T06:52:36.765810+00:00"
+  },
+  "BRETT/USDT": {
+    "direction": "SHORT",
     "confidence": 1.0,
     "count": 1,
-    "exchange": "mexc",
-    "price": 0.00668,
-    "last_seen": "2026-12-21T00:59:59.181988+00:00"
+    "exchange": "bitget",
+    "price": 0.002591,
+    "last_seen": "2026-12-21T06:52:36.765810+00:00"
   }
 }

@@ -1,18 +1,1 @@
-{
-  "BONK/USDT": {
-    "direction": "SHORT",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "okx",
-    "price": 1.902e-06,
-    "last_seen": "2026-12-21T16:28:07.564086+00:00"
-  },
-  "MOODENG/USDT": {
-    "direction": "SHORT",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "okx",
-    "price": 0.02281,
-    "last_seen": "2026-12-21T16:28:07.564086+00:00"
-  }
-}
+{}

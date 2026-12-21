@@ -1,26 +1,18 @@
 {
-  "DOGS/USDT": {
+  "BONK/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "bitget",
-    "price": 2.142e-05,
-    "last_seen": "2026-12-21T06:52:36.765810+00:00"
+    "exchange": "okx",
+    "price": 1.902e-06,
+    "last_seen": "2026-12-21T16:28:07.564086+00:00"
   },
-  "SPX/USDT": {
+  "MOODENG/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "bitget",
-    "price": 0.2479,
-    "last_seen": "2026-12-21T06:52:36.765810+00:00"
-  },
-  "BRETT/USDT": {
-    "direction": "SHORT",
-    "confidence": 1.0,
-    "count": 1,
-    "exchange": "bitget",
-    "price": 0.002591,
-    "last_seen": "2026-12-21T06:52:36.765810+00:00"
+    "exchange": "okx",
+    "price": 0.02281,
+    "last_seen": "2026-12-21T16:28:07.564086+00:00"
   }
 }

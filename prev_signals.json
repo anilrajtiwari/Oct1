@@ -1,10 +1,10 @@
 {
-  "ORDI/USDT": {
+  "DOGS/USDT": {
     "direction": "SHORT",
-    "confidence": 0.75,
+    "confidence": 1.0,
     "count": 1,
-    "exchange": "okx",
-    "price": 2.168,
-    "last_seen": "2026-12-22T04:50:11.457841+00:00"
+    "exchange": "bitget",
+    "price": 2.09e-05,
+    "last_seen": "2026-12-22T12:19:49.959609+00:00"
   }
 }

@@ -1,18 +1,26 @@
 {
-  "MEME/USDT": {
+  "WIF/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "okx",
-    "price": 0.0003657,
-    "last_seen": "2026-12-22T19:46:32.174147+00:00"
+    "exchange": "bitget",
+    "price": 0.11,
+    "last_seen": "2026-12-23T00:04:10.759111+00:00"
   },
-  "ORDI/USDT": {
+  "FLOKI/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "kucoin",
-    "price": 2.1602,
-    "last_seen": "2026-12-22T19:46:32.174147+00:00"
+    "price": 1.5309e-05,
+    "last_seen": "2026-12-23T00:04:10.759111+00:00"
+  },
+  "PIPPIN/USDT": {
+    "direction": "SHORT",
+    "confidence": 0.75,
+    "count": 1,
+    "exchange": "mexc",
+    "price": 0.00967,
+    "last_seen": "2026-12-23T00:04:10.759111+00:00"
   }
 }

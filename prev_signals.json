@@ -1,26 +1,26 @@
 {
-  "ORDI/USDT": {
+  "MOODENG/USDT": {
     "direction": "LONG",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "bitget",
-    "price": 2.218,
-    "last_seen": "2026-12-24T01:01:41.335216+00:00"
+    "exchange": "okx",
+    "price": 0.02426,
+    "last_seen": "2026-12-24T07:09:13.659414+00:00"
   },
-  "MEME/USDT": {
+  "FLOKI/USDT": {
     "direction": "SHORT",
     "confidence": 0.75,
     "count": 1,
     "exchange": "mexc",
-    "price": 0.0003689,
-    "last_seen": "2026-12-24T01:01:41.335216+00:00"
+    "price": 1.537e-05,
+    "last_seen": "2026-12-24T07:09:13.659414+00:00"
   },
-  "MOODENG/USDT": {
-    "direction": "SHORT",
+  "PENGU/USDT": {
+    "direction": "LONG",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "kucoin",
-    "price": 0.024,
-    "last_seen": "2026-12-24T01:01:41.335216+00:00"
+    "exchange": "bitget",
+    "price": 0.003275,
+    "last_seen": "2026-12-24T07:09:13.659414+00:00"
   }
 }

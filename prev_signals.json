@@ -1,10 +1,10 @@
 {
-  "CHILLGUY/USDT": {
-    "direction": "SHORT",
+  "PIPPIN/USDT": {
+    "direction": "LONG",
     "confidence": 0.75,
     "count": 1,
-    "exchange": "bitget",
-    "price": 0.0075,
-    "last_seen": "2026-12-26T00:58:50.433443+00:00"
+    "exchange": "kucoin",
+    "price": 0.00992,
+    "last_seen": "2026-12-26T06:57:41.298331+00:00"
   }
 }

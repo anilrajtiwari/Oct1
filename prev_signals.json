@@ -1,18 +1,18 @@
 {
-  "BAN/USDT": {
-    "direction": "LONG",
-    "confidence": 0.75,
-    "count": 1,
-    "exchange": "bitget",
-    "price": 0.04437,
-    "last_seen": "2026-12-26T22:33:46.634846+00:00"
-  },
-  "POPCAT/USDT": {
+  "PEPE/USDT": {
     "direction": "LONG",
     "confidence": 0.75,
     "count": 1,
     "exchange": "mexc",
-    "price": 0.02278,
-    "last_seen": "2026-12-26T22:33:46.634846+00:00"
+    "price": 3.8067e-06,
+    "last_seen": "2026-12-27T02:07:39.070151+00:00"
+  },
+  "FARTCOIN/USDT": {
+    "direction": "LONG",
+    "confidence": 0.75,
+    "count": 1,
+    "exchange": "mexc",
+    "price": 0.06517,
+    "last_seen": "2026-12-27T02:07:39.070151+00:00"
   }
 }

@@ -1,10 +1,10 @@
 {
-  "PIPPIN/USDT": {
-    "direction": "SHORT",
+  "MOODENG/USDT": {
+    "direction": "LONG",
     "confidence": 0.75,
     "count": 1,
     "exchange": "mexc",
-    "price": 0.01148,
-    "last_seen": "2026-12-27T16:45:36.592872+00:00"
+    "price": 0.02399,
+    "last_seen": "2026-12-27T21:12:34.311195+00:00"
   }
 }

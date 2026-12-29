@@ -1,10 +1,10 @@
 {
-  "PEPE/USDT": {
+  "KOMA/USDT": {
     "direction": "SHORT",
-    "confidence": 0.75,
+    "confidence": 1.0,
     "count": 1,
-    "exchange": "okx",
-    "price": 3.7632e-06,
-    "last_seen": "2026-12-29T02:43:09.485994+00:00"
+    "exchange": "mexc",
+    "price": 0.011555,
+    "last_seen": "2026-12-29T10:15:05.939666+00:00"
   }
 }

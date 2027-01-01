@@ -1,1 +1,10 @@
-{}
+{
+  "1000CAT/USDT": {
+    "direction": "SHORT",
+    "confidence": 0.75,
+    "count": 1,
+    "exchange": "bitget",
+    "price": 0.001184,
+    "last_seen": "2027-01-01T03:25:53.727474+00:00"
+  }
+}

@@ -1,1 +1,10 @@
-{}
+{
+  "FLOKI/USDT": {
+    "direction": "SHORT",
+    "confidence": 0.75,
+    "count": 1,
+    "exchange": "okx",
+    "price": 1.352e-05,
+    "last_seen": "2027-01-02T07:32:38.932407+00:00"
+  }
+}
